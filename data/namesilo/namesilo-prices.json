@@ -2,7 +2,7 @@
   "meta": {
     "source": "NameSilo API",
     "endpoint": "https://www.namesilo.com/api/getPrices",
-    "generated_at": "2026-11-27T16:24:10.990Z",
+    "generated_at": "2026-11-28T15:16:47.939Z",
     "currency": "USD",
     "tlds_in_output": 463,
     "notes": "Year=1 prices at this account's price level."
@@ -3131,7 +3131,7 @@
     },
     "id": {
       "regular-price": {
-        "create": 9.89,
+        "create": 20.65,
         "renew": 20.65,
         "transfer": 19.75
       }
