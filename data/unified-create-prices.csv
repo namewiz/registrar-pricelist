@@ -362,7 +362,7 @@ com.kw,openprovider,USD,315.81
 com.ky,openprovider,USD,91.76
 com.kz,openprovider,USD,120
 com.lc,openprovider,USD,29
-com.lk,openprovider,USD,47.21
+com.lk,openprovider,USD,47.14
 com.lv,openprovider,USD,26.4
 com.ly,openprovider,USD,132.31
 com.mg,openprovider,USD,144.96
@@ -374,7 +374,7 @@ com.mw,openprovider,USD,195.58
 com.mx,openprovider,USD,15.98
 com.nf,openprovider,USD,123.5
 com.ng,nira,NGN,6000
-com.ng,nira,USD,4.32
+com.ng,nira,USD,4.39
 com.om,openprovider,USD,211.69
 com.pa,openprovider,USD,150
 com.pe,openprovider,USD,110
@@ -495,13 +495,13 @@ edu.gh,openprovider,USD,1000.92
 edu.gl,openprovider,USD,83.13
 edu.gr,openprovider,USD,13.22
 edu.hn,openprovider,USD,109.3
-edu.lk,openprovider,USD,47.21
+edu.lk,openprovider,USD,47.14
 edu.lv,openprovider,USD,26.4
 edu.mk,openprovider,USD,51
 edu.mu,openprovider,USD,109
 edu.mx,openprovider,USD,11.8
 edu.ng,nira,NGN,6000
-edu.ng,nira,USD,4.32
+edu.ng,nira,USD,4.39
 edu.pl,openprovider,USD,30.9
 edu.vn,openprovider,USD,145
 edu.vu,openprovider,USD,142
@@ -712,7 +712,7 @@ hu,openprovider,USD,23.01
 hu.com,openprovider,USD,52.92
 hu.net,openprovider,USD,52.92
 i.ng,nira,NGN,6000
-i.ng,nira,USD,4.32
+i.ng,nira,USD,4.39
 icu,openprovider,USD,25.98
 id.au,openprovider,USD,13.99
 id.lv,openprovider,USD,26.4
@@ -858,7 +858,7 @@ link,openprovider,USD,18
 live,openprovider,USD,43
 living,openprovider,USD,45
 livorno.it,openprovider,USD,18.35
-lk,openprovider,USD,53.5
+lk,openprovider,USD,53.42
 llc,openprovider,USD,49
 ln.cn,openprovider,USD,33.26
 lo.it,openprovider,USD,18.35
@@ -1044,7 +1044,7 @@ net.mx,openprovider,USD,15.98
 net.mz,openprovider,USD,333.64
 net.nf,openprovider,USD,88
 net.ng,nira,NGN,6000
-net.ng,nira,USD,4.32
+net.ng,nira,USD,4.39
 net.nz,openprovider,USD,25.24
 net.om,openprovider,USD,211.69
 net.pe,openprovider,USD,110
@@ -1071,7 +1071,7 @@ news,openprovider,USD,41
 nexus,openprovider,USD,12
 nf,openprovider,USD,240
 ng,nira,NGN,13000
-ng,nira,USD,9.37
+ng,nira,USD,9.51
 ngo,openprovider,USD,30
 nieruchomosci.pl,openprovider,USD,30.9
 ninja,openprovider,USD,34
@@ -1159,7 +1159,7 @@ org.ki,openprovider,USD,239.47
 org.ky,openprovider,USD,91.76
 org.kz,openprovider,USD,120
 org.lc,openprovider,USD,29
-org.lk,openprovider,USD,47.21
+org.lk,openprovider,USD,47.14
 org.lv,openprovider,USD,26.4
 org.ma,openprovider,USD,116
 org.mg,openprovider,USD,229.52
@@ -1171,7 +1171,7 @@ org.mx,openprovider,USD,15.98
 org.mz,openprovider,USD,333.64
 org.nf,openprovider,USD,91
 org.ng,nira,NGN,6000
-org.ng,nira,USD,4.32
+org.ng,nira,USD,4.39
 org.nz,openprovider,USD,25.24
 org.om,openprovider,USD,211.69
 org.pe,openprovider,USD,110
@@ -1276,7 +1276,7 @@ pr.it,openprovider,USD,18.35
 prato.it,openprovider,USD,18.35
 prd.fr,openprovider,USD,57.52
 premium.ng,nira,NGN,101700
-premium.ng,nira,USD,73.28
+premium.ng,nira,USD,74.37
 press,openprovider,USD,79.98
 presse.fr,openprovider,USD,57.52
 pri.ee,openprovider,USD,75.24
@@ -1400,7 +1400,7 @@ sc.cn,openprovider,USD,33.26
 sc.ke,openprovider,USD,163.37
 sc.tz,openprovider,USD,69.03
 sch.ng,nira,NGN,6000
-sch.ng,nira,USD,4.32
+sch.ng,nira,USD,4.39
 school,openprovider,USD,38
 school.nz,openprovider,USD,25.24
 schule,openprovider,USD,35
