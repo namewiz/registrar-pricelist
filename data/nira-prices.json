@@ -1,66 +1,66 @@
 {
   "meta": {
     "source": "manual-nira-pricelist",
-    "generated_at": "2026-11-30T18:47:23.850Z",
+    "generated_at": "2026-12-02T01:45:10.850Z",
     "data_currency": "USD",
-    "exchange_rate": 1367.449972,
+    "exchange_rate": 1381.289997,
     "orig_currency": "NGN"
   },
   "data": {
     "ng": {
       "regular-price": {
-        "create": 9.51,
-        "renew": 9.51,
-        "transfer": 9.51
+        "create": 9.41,
+        "renew": 9.41,
+        "transfer": 9.41
       }
     },
     "com.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "org.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "net.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "mobi.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "i.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "sch.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "edu.ng": {
       "regular-price": {
-        "create": 4.39,
-        "renew": 4.39,
-        "transfer": 4.39
+        "create": 4.34,
+        "renew": 4.34,
+        "transfer": 4.34
       }
     },
     "name.ng": {
@@ -72,9 +72,9 @@
     },
     "premium.ng": {
       "regular-price": {
-        "create": 74.37,
-        "renew": 74.37,
-        "transfer": 74.37
+        "create": 73.63,
+        "renew": 73.63,
+        "transfer": 73.63
       }
     }
   },

@@ -2,7 +2,7 @@
   "meta": {
     "source": "NameSilo API",
     "endpoint": "https://www.namesilo.com/api/getPrices",
-    "generated_at": "2026-11-30T18:47:25.228Z",
+    "generated_at": "2026-12-02T01:45:12.072Z",
     "currency": "USD",
     "tlds_in_output": 463,
     "notes": "Year=1 prices at this account's price level."
@@ -10,14 +10,14 @@
   "data": {
     "com": {
       "regular-price": {
-        "create": 9.99,
+        "create": 12,
         "renew": 12,
         "transfer": 11.5
       }
     },
     "net": {
       "regular-price": {
-        "create": 9.99,
+        "create": 11.85,
         "renew": 11.85,
         "transfer": 11.35
       }
@@ -31,14 +31,14 @@
     },
     "club": {
       "regular-price": {
-        "create": 1.89,
+        "create": 4.89,
         "renew": 19.39,
         "transfer": 16.5
       }
     },
     "biz": {
       "regular-price": {
-        "create": 1.89,
+        "create": 7.89,
         "renew": 23.39,
         "transfer": 19.95
       }
@@ -486,7 +486,7 @@
     },
     "click": {
       "regular-price": {
-        "create": 1.65,
+        "create": 2.09,
         "renew": 12.89,
         "transfer": 11.49
       }
@@ -717,7 +717,7 @@
     },
     "design": {
       "regular-price": {
-        "create": 3.65,
+        "create": 58.39,
         "renew": 58.39,
         "transfer": 49.5
       }
@@ -1214,7 +1214,7 @@
     },
     "help": {
       "regular-price": {
-        "create": 1.65,
+        "create": 2.09,
         "renew": 32.39,
         "transfer": 28.99
       }
@@ -1354,7 +1354,7 @@
     },
     "io": {
       "regular-price": {
-        "create": 23.89,
+        "create": 37.39,
         "renew": 69.89,
         "transfer": 53.49
       }
@@ -1977,7 +1977,7 @@
     },
     "rest": {
       "regular-price": {
-        "create": 1.65,
+        "create": 2.09,
         "renew": 28.89,
         "transfer": 28.99
       }
@@ -2152,7 +2152,7 @@
     },
     "shop": {
       "regular-price": {
-        "create": 2.45,
+        "create": 2.89,
         "renew": 38.89,
         "transfer": 35.99
       }
@@ -2823,14 +2823,14 @@
     },
     "uk": {
       "regular-price": {
-        "create": 2.15,
+        "create": 6.39,
         "renew": 6.39,
         "transfer": 5.99
       }
     },
     "nyc": {
       "regular-price": {
-        "create": 7.15,
+        "create": 31.89,
         "renew": 31.89,
         "transfer": 29.99
       }
@@ -2942,7 +2942,7 @@
     },
     "health": {
       "regular-price": {
-        "create": 3.65,
+        "create": 77.89,
         "renew": 77.89,
         "transfer": 64.95
       }
@@ -3012,7 +3012,7 @@
     },
     "my": {
       "regular-price": {
-        "create": 1.49,
+        "create": 3.39,
         "renew": 29.89,
         "transfer": 27.99
       }
@@ -3124,7 +3124,7 @@
     },
     "co.uk": {
       "regular-price": {
-        "create": 2.15,
+        "create": 6.39,
         "renew": 6.39,
         "transfer": 5.99
       }

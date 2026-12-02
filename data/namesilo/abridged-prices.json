@@ -152,7 +152,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.89,
+      "create": 7.89,
       "renew": 23.39,
       "transfer": 19.95
     },
@@ -312,7 +312,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.65,
+      "create": 2.09,
       "renew": 12.89,
       "transfer": 11.49
     },
@@ -332,7 +332,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.89,
+      "create": 4.89,
       "renew": 19.39,
       "transfer": 16.5
     },
@@ -352,7 +352,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 2.15,
+      "create": 6.39,
       "renew": 6.39,
       "transfer": 5.99
     },
@@ -362,7 +362,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 9.99,
+      "create": 12,
       "renew": 12,
       "transfer": 11.5
     },
@@ -380,9 +380,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "com.ng"
   },
@@ -450,7 +450,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 3.65,
+      "create": 58.39,
       "renew": 58.39,
       "transfer": 49.5
     },
@@ -498,9 +498,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "edu.ng"
   },
@@ -698,7 +698,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 3.65,
+      "create": 77.89,
       "renew": 77.89,
       "transfer": 64.95
     },
@@ -708,7 +708,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.65,
+      "create": 2.09,
       "renew": 32.39,
       "transfer": 28.99
     },
@@ -746,9 +746,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "i.ng"
   },
@@ -796,7 +796,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 23.89,
+      "create": 37.39,
       "renew": 69.89,
       "transfer": 53.49
     },
@@ -1014,7 +1014,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 9.99,
+      "create": 11.85,
       "renew": 11.85,
       "transfer": 11.35
     },
@@ -1032,9 +1032,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "net.ng"
   },
@@ -1070,9 +1070,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 9.51,
-      "renew": 9.51,
-      "transfer": 9.51
+      "create": 9.41,
+      "renew": 9.41,
+      "transfer": 9.41
     },
     "tld": "ng"
   },
@@ -1090,7 +1090,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 7.15,
+      "create": 31.89,
       "renew": 31.89,
       "transfer": 29.99
     },
@@ -1148,9 +1148,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "org.ng"
   },
@@ -1216,9 +1216,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 74.37,
-      "renew": 74.37,
-      "transfer": 74.37
+      "create": 73.63,
+      "renew": 73.63,
+      "transfer": 73.63
     },
     "tld": "premium.ng"
   },
@@ -1246,7 +1246,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.65,
+      "create": 2.09,
       "renew": 28.89,
       "transfer": 28.99
     },
@@ -1314,9 +1314,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.39,
-      "renew": 4.39,
-      "transfer": 4.39
+      "create": 4.34,
+      "renew": 4.34,
+      "transfer": 4.34
     },
     "tld": "sch.ng"
   },
@@ -1344,7 +1344,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 2.45,
+      "create": 2.89,
       "renew": 38.89,
       "transfer": 35.99
     },
@@ -1564,7 +1564,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 2.15,
+      "create": 6.39,
       "renew": 6.39,
       "transfer": 5.99
     },
