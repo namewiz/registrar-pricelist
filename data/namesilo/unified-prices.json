@@ -890,9 +890,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "com.ng"
   },
@@ -1368,9 +1368,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "edu.ng"
   },
@@ -2216,9 +2216,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "i.ng"
   },
@@ -3032,9 +3032,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "net.ng"
   },
@@ -3070,9 +3070,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 9.41,
-      "renew": 9.41,
-      "transfer": 9.41
+      "create": 9.43,
+      "renew": 9.43,
+      "transfer": 9.43
     },
     "tld": "ng"
   },
@@ -3130,7 +3130,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 1.89,
+      "create": 5.89,
       "renew": 24.65,
       "transfer": 23.75
     },
@@ -3170,7 +3170,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 9.49,
+      "create": 10.29,
       "renew": 13.49,
       "transfer": 11.99
     },
@@ -3188,9 +3188,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "org.ng"
   },
@@ -3386,9 +3386,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 73.63,
-      "renew": 73.63,
-      "transfer": 73.63
+      "create": 73.78,
+      "renew": 73.78,
+      "transfer": 73.78
     },
     "tld": "premium.ng"
   },
@@ -3764,9 +3764,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.34,
-      "renew": 4.34,
-      "transfer": 4.34
+      "create": 4.35,
+      "renew": 4.35,
+      "transfer": 4.35
     },
     "tld": "sch.ng"
   },

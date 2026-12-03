@@ -107,7 +107,7 @@ nyc,generic,,"New York City businesses, neighbourhoods and local services",geogr
 one,generic,,"Personal brands, flagship products and all-in-one services",cheap|short|social & lifestyle
 onl,generic,,"Online services, stores and personal websites",cheap|short
 online,generic,,"Online businesses, shops, services and personal projects",business|cheap|popular
-org,generic,,"Nonprofits, charities, communities and open-source projects",cheap|popular|short|social & lifestyle
+org,generic,,"Nonprofits, charities, communities and open-source projects",popular|short|social & lifestyle
 org.ng,second-level,NG,"Nigerian nonprofits, charities and community groups",cheap|geographic|social & lifestyle
 page,generic,,"Personal pages, landing pages and event pages; HTTPS required",business
 photo,generic,,"Photography, photo galleries, image sharing and editing",arts & media
