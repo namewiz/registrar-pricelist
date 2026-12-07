@@ -1,17 +1,17 @@
 {
   "meta": {
     "source": "manual-nira-pricelist",
-    "generated_at": "2026-12-06T15:26:31.914Z",
+    "generated_at": "2026-12-07T18:51:45.986Z",
     "data_currency": "USD",
-    "exchange_rate": 1384.560041,
+    "exchange_rate": 1385.569995,
     "orig_currency": "NGN"
   },
   "data": {
     "ng": {
       "regular-price": {
-        "create": 9.39,
-        "renew": 9.39,
-        "transfer": 9.39
+        "create": 9.38,
+        "renew": 9.38,
+        "transfer": 9.38
       }
     },
     "com.ng": {
@@ -72,9 +72,9 @@
     },
     "premium.ng": {
       "regular-price": {
-        "create": 73.45,
-        "renew": 73.45,
-        "transfer": 73.45
+        "create": 73.4,
+        "renew": 73.4,
+        "transfer": 73.4
       }
     }
   },

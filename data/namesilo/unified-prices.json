@@ -2666,7 +2666,7 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 3.89,
+      "create": 6.78,
       "renew": 37.89,
       "transfer": 34.99
     },
@@ -3070,9 +3070,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 9.39,
-      "renew": 9.39,
-      "transfer": 9.39
+      "create": 9.38,
+      "renew": 9.38,
+      "transfer": 9.38
     },
     "tld": "ng"
   },
@@ -3386,9 +3386,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 73.45,
-      "renew": 73.45,
-      "transfer": 73.45
+      "create": 73.4,
+      "renew": 73.4,
+      "transfer": 73.4
     },
     "tld": "premium.ng"
   },
