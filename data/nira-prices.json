@@ -1,66 +1,66 @@
 {
   "meta": {
     "source": "manual-nira-pricelist",
-    "generated_at": "2026-12-10T22:12:24.773Z",
+    "generated_at": "2026-12-11T23:03:59.430Z",
     "data_currency": "USD",
-    "exchange_rate": 1393.670014,
+    "exchange_rate": 1395.290018,
     "orig_currency": "NGN"
   },
   "data": {
     "ng": {
       "regular-price": {
-        "create": 9.33,
-        "renew": 9.33,
-        "transfer": 9.33
+        "create": 9.32,
+        "renew": 9.32,
+        "transfer": 9.32
       }
     },
     "com.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "org.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "net.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "mobi.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "i.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "sch.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "edu.ng": {
       "regular-price": {
-        "create": 4.31,
-        "renew": 4.31,
-        "transfer": 4.31
+        "create": 4.3,
+        "renew": 4.3,
+        "transfer": 4.3
       }
     },
     "name.ng": {
@@ -72,9 +72,9 @@
     },
     "premium.ng": {
       "regular-price": {
-        "create": 72.97,
-        "renew": 72.97,
-        "transfer": 72.97
+        "create": 72.89,
+        "renew": 72.89,
+        "transfer": 72.89
       }
     }
   },
