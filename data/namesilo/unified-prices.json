@@ -890,9 +890,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "com.ng"
   },
@@ -1368,9 +1368,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "edu.ng"
   },
@@ -2216,9 +2216,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "i.ng"
   },
@@ -3032,9 +3032,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "net.ng"
   },
@@ -3070,9 +3070,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 9.29,
-      "renew": 9.29,
-      "transfer": 9.29
+      "create": 9.31,
+      "renew": 9.31,
+      "transfer": 9.31
     },
     "tld": "ng"
   },
@@ -3188,9 +3188,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "org.ng"
   },
@@ -3386,9 +3386,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 72.68,
-      "renew": 72.68,
-      "transfer": 72.68
+      "create": 72.81,
+      "renew": 72.81,
+      "transfer": 72.81
     },
     "tld": "premium.ng"
   },
@@ -3764,9 +3764,9 @@
     },
     "provider": "nira",
     "regular-price": {
-      "create": 4.29,
-      "renew": 4.29,
-      "transfer": 4.29
+      "create": 4.3,
+      "renew": 4.3,
+      "transfer": 4.3
     },
     "tld": "sch.ng"
   },
