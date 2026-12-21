@@ -2,7 +2,7 @@
   "meta": {
     "source": "NameSilo API",
     "endpoint": "https://www.namesilo.com/api/getPrices",
-    "generated_at": "2026-12-20T11:50:34.472Z",
+    "generated_at": "2026-12-21T14:40:52.593Z",
     "currency": "USD",
     "tlds_in_output": 463,
     "notes": "Year=1 prices at this account's price level."

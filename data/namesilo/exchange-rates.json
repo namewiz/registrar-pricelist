@@ -4,16 +4,16 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "AE",
     "currencyName": "United Arab Emirates dirham",
     "currencySymbol": "د.إ",
     "currencyCode": "AED",
-    "exchangeRate": 3.67255589,
-    "inverseRate": 0.27228993
+    "exchangeRate": 3.67268734,
+    "inverseRate": 0.27228019
   },
   {
     "countryCode": "AF",
@@ -76,16 +76,16 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "AU",
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "AW",
@@ -100,16 +100,16 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "AZ",
     "currencyName": "Azerbaijani manat",
     "currencySymbol": "₼",
     "currencyCode": "AZN",
-    "exchangeRate": 1.70011793,
-    "inverseRate": 0.58819449
+    "exchangeRate": 1.70054732,
+    "inverseRate": 0.58804597
   },
   {
     "countryCode": "BA",
@@ -132,16 +132,16 @@
     "currencyName": "Bangladeshi taka",
     "currencySymbol": "৳",
     "currencyCode": "BDT",
-    "exchangeRate": 124.67590217,
-    "inverseRate": 0.0080208
+    "exchangeRate": 124.89867477,
+    "inverseRate": 0.00800649
   },
   {
     "countryCode": "BE",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "BF",
@@ -180,8 +180,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "BN",
@@ -196,8 +196,8 @@
     "currencyName": "Singapore dollar",
     "currencySymbol": "$",
     "currencyCode": "SGD",
-    "exchangeRate": 1.30164113,
-    "inverseRate": 0.76826091
+    "exchangeRate": 1.30234349,
+    "inverseRate": 0.76784658
   },
   {
     "countryCode": "BO",
@@ -212,8 +212,8 @@
     "currencyName": "Brazilian real",
     "currencySymbol": "R$",
     "currencyCode": "BRL",
-    "exchangeRate": 5.67299426,
-    "inverseRate": 0.17627376
+    "exchangeRate": 5.67848599,
+    "inverseRate": 0.17610328
   },
   {
     "countryCode": "BS",
@@ -228,8 +228,8 @@
     "currencyName": "Indian rupee",
     "currencySymbol": "₹",
     "currencyCode": "INR",
-    "exchangeRate": 92.29365935,
-    "inverseRate": 0.01083498
+    "exchangeRate": 92.3419847,
+    "inverseRate": 0.01082931
   },
   {
     "countryCode": "BW",
@@ -260,16 +260,16 @@
     "currencyName": "Canadian dollar",
     "currencySymbol": "$",
     "currencyCode": "CAD",
-    "exchangeRate": 1.44288922,
-    "inverseRate": 0.6930539
+    "exchangeRate": 1.4410585,
+    "inverseRate": 0.69393436
   },
   {
     "countryCode": "CC",
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "CD",
@@ -300,8 +300,8 @@
     "currencyName": "Swiss franc",
     "currencySymbol": "Fr.",
     "currencyCode": "CHF",
-    "exchangeRate": 0.86753352,
-    "inverseRate": 1.15269321
+    "exchangeRate": 0.8680773,
+    "inverseRate": 1.15197115
   },
   {
     "countryCode": "CI",
@@ -316,16 +316,16 @@
     "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "currencyCode": "NZD",
-    "exchangeRate": 1.86709005,
-    "inverseRate": 0.53559281
+    "exchangeRate": 1.86672298,
+    "inverseRate": 0.53569812
   },
   {
     "countryCode": "CL",
     "currencyName": "Chilean peso",
     "currencySymbol": "$",
     "currencyCode": "CLP",
-    "exchangeRate": 1013.62824485,
-    "inverseRate": 0.00098655
+    "exchangeRate": 1014.20176298,
+    "inverseRate": 0.000986
   },
   {
     "countryCode": "CM",
@@ -340,8 +340,8 @@
     "currencyName": "Chinese yuan",
     "currencySymbol": "¥",
     "currencyCode": "CNY",
-    "exchangeRate": 6.70442214,
-    "inverseRate": 0.14915529
+    "exchangeRate": 6.70622711,
+    "inverseRate": 0.14911514
   },
   {
     "countryCode": "CO",
@@ -380,32 +380,32 @@
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "CY",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "CZ",
     "currencyName": "Czech koruna",
     "currencySymbol": "Kč",
     "currencyCode": "CZK",
-    "exchangeRate": 22.88525049,
-    "inverseRate": 0.04369627
+    "exchangeRate": 22.89477867,
+    "inverseRate": 0.04367808
   },
   {
     "countryCode": "DE",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "DJ",
@@ -420,8 +420,8 @@
     "currencyName": "Danish krone",
     "currencySymbol": "kr",
     "currencyCode": "DKK",
-    "exchangeRate": 6.98234961,
-    "inverseRate": 0.14321827
+    "exchangeRate": 6.98770958,
+    "inverseRate": 0.14310841
   },
   {
     "countryCode": "DM",
@@ -444,32 +444,32 @@
     "currencyName": "Algerian dinar",
     "currencySymbol": "د.ج",
     "currencyCode": "DZD",
-    "exchangeRate": 139.95320424,
-    "inverseRate": 0.00714525
+    "exchangeRate": 139.99164475,
+    "inverseRate": 0.00714328
   },
   {
     "countryCode": "EE",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "EG",
     "currencyName": "Egyptian pound",
     "currencySymbol": "£",
     "currencyCode": "EGP",
-    "exchangeRate": 54.14711522,
-    "inverseRate": 0.0184682
+    "exchangeRate": 53.99246151,
+    "inverseRate": 0.0185211
   },
   {
     "countryCode": "EH",
     "currencyName": "Algerian dinar",
     "currencySymbol": "دج",
     "currencyCode": "DZD",
-    "exchangeRate": 139.95320424,
-    "inverseRate": 0.00714525
+    "exchangeRate": 139.99164475,
+    "inverseRate": 0.00714328
   },
   {
     "countryCode": "EH",
@@ -500,8 +500,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "ET",
@@ -516,8 +516,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "FJ",
@@ -532,16 +532,16 @@
     "currencyName": "Danish krone",
     "currencySymbol": "kr",
     "currencyCode": "DKK",
-    "exchangeRate": 6.98234961,
-    "inverseRate": 0.14321827
+    "exchangeRate": 6.98770958,
+    "inverseRate": 0.14310841
   },
   {
     "countryCode": "FR",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "GA",
@@ -556,8 +556,8 @@
     "currencyName": "British pound",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "GD",
@@ -572,24 +572,24 @@
     "currencyName": "lari",
     "currencySymbol": "₾",
     "currencyCode": "GEL",
-    "exchangeRate": 2.58744292,
-    "inverseRate": 0.38648196
+    "exchangeRate": 2.58374646,
+    "inverseRate": 0.38703488
   },
   {
     "countryCode": "GF",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "GG",
     "currencyName": "British pound",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "GH",
@@ -612,8 +612,8 @@
     "currencyName": "krone",
     "currencySymbol": "kr.",
     "currencyCode": "DKK",
-    "exchangeRate": 6.98234961,
-    "inverseRate": 0.14321827
+    "exchangeRate": 6.98770958,
+    "inverseRate": 0.14310841
   },
   {
     "countryCode": "GM",
@@ -636,8 +636,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "GQ",
@@ -652,8 +652,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "GT",
@@ -684,8 +684,8 @@
     "currencyName": "Hong Kong dollar",
     "currencySymbol": "$",
     "currencyCode": "HKD",
-    "exchangeRate": 7.83488631,
-    "inverseRate": 0.12763427
+    "exchangeRate": 7.83376033,
+    "inverseRate": 0.12765262
   },
   {
     "countryCode": "HN",
@@ -700,8 +700,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "HT",
@@ -716,48 +716,48 @@
     "currencyName": "Hungarian forint",
     "currencySymbol": "Ft",
     "currencyCode": "HUF",
-    "exchangeRate": 341.62050667,
-    "inverseRate": 0.00292722
+    "exchangeRate": 342.11481833,
+    "inverseRate": 0.002923
   },
   {
     "countryCode": "ID",
     "currencyName": "Indonesian rupiah",
     "currencySymbol": "Rp",
     "currencyCode": "IDR",
-    "exchangeRate": 18447.00182257,
-    "inverseRate": 0.00005421
+    "exchangeRate": 18425.66472992,
+    "inverseRate": 0.00005427
   },
   {
     "countryCode": "IE",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "IL",
     "currencyName": "Israeli new shekel",
     "currencySymbol": "₪",
     "currencyCode": "ILS",
-    "exchangeRate": 3.31763555,
-    "inverseRate": 0.30141949
+    "exchangeRate": 3.32739768,
+    "inverseRate": 0.30053516
   },
   {
     "countryCode": "IM",
     "currencyName": "British pound",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "IN",
     "currencyName": "Indian rupee",
     "currencySymbol": "₹",
     "currencyCode": "INR",
-    "exchangeRate": 92.29365935,
-    "inverseRate": 0.01083498
+    "exchangeRate": 92.3419847,
+    "inverseRate": 0.01082931
   },
   {
     "countryCode": "IQ",
@@ -780,24 +780,24 @@
     "currencyName": "Icelandic króna",
     "currencySymbol": "kr",
     "currencyCode": "ISK",
-    "exchangeRate": 127.41449806,
-    "inverseRate": 0.0078484
+    "exchangeRate": 127.49435415,
+    "inverseRate": 0.00784348
   },
   {
     "countryCode": "IT",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "JE",
     "currencyName": "British pound",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "JM",
@@ -820,8 +820,8 @@
     "currencyName": "Japanese yen",
     "currencySymbol": "¥",
     "currencyCode": "JPY",
-    "exchangeRate": 161.43979911,
-    "inverseRate": 0.00619426
+    "exchangeRate": 161.70181877,
+    "inverseRate": 0.00618422
   },
   {
     "countryCode": "KE",
@@ -852,8 +852,8 @@
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "KM",
@@ -876,8 +876,8 @@
     "currencyName": "South Korean won",
     "currencySymbol": "₩",
     "currencyCode": "KRW",
-    "exchangeRate": 1344.18889375,
-    "inverseRate": 0.00074394
+    "exchangeRate": 1332.7734678,
+    "inverseRate": 0.00075032
   },
   {
     "countryCode": "KW",
@@ -900,8 +900,8 @@
     "currencyName": "Kazakhstani tenge",
     "currencySymbol": "₸",
     "currencyCode": "KZT",
-    "exchangeRate": 463.1453615,
-    "inverseRate": 0.00215915
+    "exchangeRate": 464.20157202,
+    "inverseRate": 0.00215424
   },
   {
     "countryCode": "LA",
@@ -932,8 +932,8 @@
     "currencyName": "Swiss franc",
     "currencySymbol": "Fr",
     "currencyCode": "CHF",
-    "exchangeRate": 0.86753352,
-    "inverseRate": 1.15269321
+    "exchangeRate": 0.8680773,
+    "inverseRate": 1.15197115
   },
   {
     "countryCode": "LK",
@@ -964,32 +964,32 @@
     "currencyName": "South African rand",
     "currencySymbol": "R",
     "currencyCode": "ZAR",
-    "exchangeRate": 17.73602087,
-    "inverseRate": 0.05638243
+    "exchangeRate": 17.72719176,
+    "inverseRate": 0.05641051
   },
   {
     "countryCode": "LT",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "LU",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "LV",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "LY",
@@ -1012,32 +1012,32 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "MD",
     "currencyName": "Moldovan leu",
     "currencySymbol": "L",
     "currencyCode": "MDL",
-    "exchangeRate": 18.65421409,
-    "inverseRate": 0.05360719
+    "exchangeRate": 18.71691708,
+    "inverseRate": 0.0534276
   },
   {
     "countryCode": "ME",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "MF",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "MG",
@@ -1092,8 +1092,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "MR",
@@ -1116,8 +1116,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "MU",
@@ -1148,16 +1148,16 @@
     "currencyName": "Mexican peso",
     "currencySymbol": "$",
     "currencyCode": "MXN",
-    "exchangeRate": 20.02809663,
-    "inverseRate": 0.04992986
+    "exchangeRate": 20.05457679,
+    "inverseRate": 0.04986393
   },
   {
     "countryCode": "MY",
     "currencyName": "Malaysian ringgit",
     "currencySymbol": "RM",
     "currencyCode": "MYR",
-    "exchangeRate": 4.18336929,
-    "inverseRate": 0.23904177
+    "exchangeRate": 4.19162166,
+    "inverseRate": 0.23857115
   },
   {
     "countryCode": "MZ",
@@ -1180,8 +1180,8 @@
     "currencyName": "South African rand",
     "currencySymbol": "R",
     "currencyCode": "ZAR",
-    "exchangeRate": 17.73602087,
-    "inverseRate": 0.05638243
+    "exchangeRate": 17.72719176,
+    "inverseRate": 0.05641051
   },
   {
     "countryCode": "NC",
@@ -1204,8 +1204,8 @@
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "NG",
@@ -1228,16 +1228,16 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "NO",
     "currencyName": "Norwegian krone",
     "currencySymbol": "kr",
     "currencyCode": "NOK",
-    "exchangeRate": 9.99112875,
-    "inverseRate": 0.10008879
+    "exchangeRate": 9.96421516,
+    "inverseRate": 0.10035913
   },
   {
     "countryCode": "NP",
@@ -1252,24 +1252,24 @@
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "NU",
     "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "currencyCode": "NZD",
-    "exchangeRate": 1.86709005,
-    "inverseRate": 0.53559281
+    "exchangeRate": 1.86672298,
+    "inverseRate": 0.53569812
   },
   {
     "countryCode": "NZ",
     "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "currencyCode": "NZD",
-    "exchangeRate": 1.86709005,
-    "inverseRate": 0.53559281
+    "exchangeRate": 1.86672298,
+    "inverseRate": 0.53569812
   },
   {
     "countryCode": "OM",
@@ -1308,16 +1308,16 @@
     "currencyName": "Papua New Guinean kina",
     "currencySymbol": "K",
     "currencyCode": "PGK",
-    "exchangeRate": 4.53106669,
-    "inverseRate": 0.22069858
+    "exchangeRate": 4.52085264,
+    "inverseRate": 0.22119721
   },
   {
     "countryCode": "PH",
     "currencyName": "Philippine peso",
     "currencySymbol": "₱",
     "currencyCode": "PHP",
-    "exchangeRate": 64.13578255,
-    "inverseRate": 0.01559192
+    "exchangeRate": 64.21983987,
+    "inverseRate": 0.01557151
   },
   {
     "countryCode": "PK",
@@ -1332,40 +1332,40 @@
     "currencyName": "Polish złoty",
     "currencySymbol": "zł",
     "currencyCode": "PLN",
-    "exchangeRate": 4.14739491,
-    "inverseRate": 0.24111521
+    "exchangeRate": 4.13921497,
+    "inverseRate": 0.2415917
   },
   {
     "countryCode": "PM",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "PN",
     "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "currencyCode": "NZD",
-    "exchangeRate": 1.86709005,
-    "inverseRate": 0.53559281
+    "exchangeRate": 1.86672298,
+    "inverseRate": 0.53569812
   },
   {
     "countryCode": "PS",
     "currencyName": "Egyptian pound",
     "currencySymbol": "E£",
     "currencyCode": "EGP",
-    "exchangeRate": 54.14711522,
-    "inverseRate": 0.0184682
+    "exchangeRate": 53.99246151,
+    "inverseRate": 0.0185211
   },
   {
     "countryCode": "PS",
     "currencyName": "Israeli new shekel",
     "currencySymbol": "₪",
     "currencyCode": "ILS",
-    "exchangeRate": 3.31763555,
-    "inverseRate": 0.30141949
+    "exchangeRate": 3.32739768,
+    "inverseRate": 0.30053516
   },
   {
     "countryCode": "PS",
@@ -1380,8 +1380,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "PY",
@@ -1396,40 +1396,40 @@
     "currencyName": "Qatari riyal",
     "currencySymbol": "ر.ق",
     "currencyCode": "QAR",
-    "exchangeRate": 3.6406521,
-    "inverseRate": 0.27467607
+    "exchangeRate": 3.64353665,
+    "inverseRate": 0.27445861
   },
   {
     "countryCode": "RE",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "RO",
     "currencyName": "Romanian leu",
     "currencySymbol": "lei",
     "currencyCode": "RON",
-    "exchangeRate": 4.99690601,
-    "inverseRate": 0.20012384
+    "exchangeRate": 4.99974343,
+    "inverseRate": 0.20001026
   },
   {
     "countryCode": "RS",
     "currencyName": "Serbian dinar",
     "currencySymbol": "дин.",
     "currencyCode": "RSD",
-    "exchangeRate": 109.87891265,
-    "inverseRate": 0.00910093
+    "exchangeRate": 110.08904762,
+    "inverseRate": 0.00908356
   },
   {
     "countryCode": "RU",
     "currencyName": "Russian ruble",
     "currencySymbol": "₽",
     "currencyCode": "RUB",
-    "exchangeRate": 82.93670629,
-    "inverseRate": 0.01205739
+    "exchangeRate": 83.1530782,
+    "inverseRate": 0.01202601
   },
   {
     "countryCode": "RW",
@@ -1444,8 +1444,8 @@
     "currencyName": "Saudi riyal",
     "currencySymbol": "ر.س",
     "currencyCode": "SAR",
-    "exchangeRate": 3.75030275,
-    "inverseRate": 0.26664514
+    "exchangeRate": 3.75144191,
+    "inverseRate": 0.26656417
   },
   {
     "countryCode": "SB",
@@ -1476,56 +1476,56 @@
     "currencyName": "Swedish krona",
     "currencySymbol": "kr",
     "currencyCode": "SEK",
-    "exchangeRate": 10.5390248,
-    "inverseRate": 0.09488544
+    "exchangeRate": 10.5199971,
+    "inverseRate": 0.09505706
   },
   {
     "countryCode": "SG",
     "currencyName": "Singapore dollar",
     "currencySymbol": "$",
     "currencyCode": "SGD",
-    "exchangeRate": 1.30164113,
-    "inverseRate": 0.76826091
+    "exchangeRate": 1.30234349,
+    "inverseRate": 0.76784658
   },
   {
     "countryCode": "SH",
     "currencyName": "Pound sterling",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "SI",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "SJ",
     "currencyName": "krone",
     "currencySymbol": "kr",
     "currencyCode": "NOK",
-    "exchangeRate": 9.99112875,
-    "inverseRate": 0.10008879
+    "exchangeRate": 9.96421516,
+    "inverseRate": 0.10035913
   },
   {
     "countryCode": "SK",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "SM",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "SN",
@@ -1588,8 +1588,8 @@
     "currencyName": "South African rand",
     "currencySymbol": "R",
     "currencyCode": "ZAR",
-    "exchangeRate": 17.73602087,
-    "inverseRate": 0.05638243
+    "exchangeRate": 17.72719176,
+    "inverseRate": 0.05641051
   },
   {
     "countryCode": "TD",
@@ -1604,8 +1604,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "TG",
@@ -1620,8 +1620,8 @@
     "currencyName": "Thai baht",
     "currencySymbol": "฿",
     "currencyCode": "THB",
-    "exchangeRate": 34.19659871,
-    "inverseRate": 0.02924267
+    "exchangeRate": 34.16860282,
+    "inverseRate": 0.02926663
   },
   {
     "countryCode": "TJ",
@@ -1636,8 +1636,8 @@
     "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "currencyCode": "NZD",
-    "exchangeRate": 1.86709005,
-    "inverseRate": 0.53559281
+    "exchangeRate": 1.86672298,
+    "inverseRate": 0.53569812
   },
   {
     "countryCode": "TM",
@@ -1652,8 +1652,8 @@
     "currencyName": "Tunisian dinar",
     "currencySymbol": "د.ت",
     "currencyCode": "TND",
-    "exchangeRate": 3.11355273,
-    "inverseRate": 0.32117651
+    "exchangeRate": 3.12676163,
+    "inverseRate": 0.31981971
   },
   {
     "countryCode": "TO",
@@ -1668,8 +1668,8 @@
     "currencyName": "Turkish lira",
     "currencySymbol": "₺",
     "currencyCode": "TRY",
-    "exchangeRate": 51.46398623,
-    "inverseRate": 0.01943106
+    "exchangeRate": 51.4544029,
+    "inverseRate": 0.01943468
   },
   {
     "countryCode": "TT",
@@ -1684,16 +1684,16 @@
     "currencyName": "Australian dollar",
     "currencySymbol": "$",
     "currencyCode": "AUD",
-    "exchangeRate": 1.54619088,
-    "inverseRate": 0.64675068
+    "exchangeRate": 1.54429832,
+    "inverseRate": 0.64754328
   },
   {
     "countryCode": "TW",
     "currencyName": "New Taiwan dollar",
     "currencySymbol": "$",
     "currencyCode": "TWD",
-    "exchangeRate": 33.12290553,
-    "inverseRate": 0.03019059
+    "exchangeRate": 33.0550022,
+    "inverseRate": 0.03025261
   },
   {
     "countryCode": "TZ",
@@ -1708,8 +1708,8 @@
     "currencyName": "Ukrainian hryvnia",
     "currencySymbol": "₴",
     "currencyCode": "UAH",
-    "exchangeRate": 45.26243279,
-    "inverseRate": 0.02209338
+    "exchangeRate": 45.25775657,
+    "inverseRate": 0.02209566
   },
   {
     "countryCode": "UG",
@@ -1740,8 +1740,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "VC",
@@ -1764,8 +1764,8 @@
     "currencyName": "Vietnamese đồng",
     "currencySymbol": "₫",
     "currencyCode": "VND",
-    "exchangeRate": 26063.45619035,
-    "inverseRate": 0.00003837
+    "exchangeRate": 26115.25897744,
+    "inverseRate": 0.00003829
   },
   {
     "countryCode": "VU",
@@ -1796,8 +1796,8 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "YE",
@@ -1812,16 +1812,16 @@
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "ZA",
     "currencyName": "South African rand",
     "currencySymbol": "R",
     "currencyCode": "ZAR",
-    "exchangeRate": 17.73602087,
-    "inverseRate": 0.05638243
+    "exchangeRate": 17.72719176,
+    "inverseRate": 0.05641051
   },
   {
     "countryCode": "ZM",
@@ -1844,47 +1844,47 @@
     "currencyName": "Chinese yuan",
     "currencySymbol": "¥",
     "currencyCode": "CNY",
-    "exchangeRate": 6.70442214,
-    "inverseRate": 0.14915529
+    "exchangeRate": 6.70622711,
+    "inverseRate": 0.14911514
   },
   {
     "countryCode": "ZW",
     "currencyName": "Euro",
     "currencySymbol": "€",
     "currencyCode": "EUR",
-    "exchangeRate": 0.93356208,
-    "inverseRate": 1.07116605
+    "exchangeRate": 0.9357702,
+    "inverseRate": 1.06863844
   },
   {
     "countryCode": "ZW",
     "currencyName": "British pound",
     "currencySymbol": "£",
     "currencyCode": "GBP",
-    "exchangeRate": 0.78182039,
-    "inverseRate": 1.27906616
+    "exchangeRate": 0.78281683,
+    "inverseRate": 1.27743804
   },
   {
     "countryCode": "ZW",
     "currencyName": "Indian rupee",
     "currencySymbol": "₹",
     "currencyCode": "INR",
-    "exchangeRate": 92.29365935,
-    "inverseRate": 0.01083498
+    "exchangeRate": 92.3419847,
+    "inverseRate": 0.01082931
   },
   {
     "countryCode": "ZW",
     "currencyName": "Japanese yen",
     "currencySymbol": "¥",
     "currencyCode": "JPY",
-    "exchangeRate": 161.43979911,
-    "inverseRate": 0.00619426
+    "exchangeRate": 161.70181877,
+    "inverseRate": 0.00618422
   },
   {
     "countryCode": "ZW",
     "currencyName": "South African rand",
     "currencySymbol": "Rs",
     "currencyCode": "ZAR",
-    "exchangeRate": 17.73602087,
-    "inverseRate": 0.05638243
+    "exchangeRate": 17.72719176,
+    "inverseRate": 0.05641051
   }
 ]
