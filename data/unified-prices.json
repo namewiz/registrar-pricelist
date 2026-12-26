@@ -16423,11 +16423,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 2.88,
-      "renew": 6.18,
+      "create": 2.9,
+      "renew": 6.22,
       "restore": 0,
       "trade": 0,
-      "transfer": 2.88,
+      "transfer": 2.9,
       "update": 0
     },
     "tld": "ru"
@@ -18001,11 +18001,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 10.74,
-      "renew": 10.74,
-      "restore": 12.09,
+      "create": 10.81,
+      "renew": 10.81,
+      "restore": 12.17,
       "trade": 0,
-      "transfer": 10.74,
+      "transfer": 10.81,
       "update": 0
     },
     "tld": "tatar"
@@ -21025,11 +21025,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 13.28,
-      "renew": 13.28,
-      "restore": 10.88,
+      "create": 13.38,
+      "renew": 13.38,
+      "restore": 10.95,
       "trade": 0,
-      "transfer": 13.28,
+      "transfer": 13.38,
       "update": 0
     },
     "tld": "xn--d1acj3b"
@@ -21492,11 +21492,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 2.88,
-      "renew": 6.18,
+      "create": 2.9,
+      "renew": 6.22,
       "restore": 0,
       "trade": 0,
-      "transfer": 2.88,
+      "transfer": 2.9,
       "update": 0
     },
     "tld": "xn--p1ai"
