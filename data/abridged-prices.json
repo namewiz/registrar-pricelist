@@ -86,9 +86,9 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 11.35,
-      "renew": 20.03,
-      "restore": 19.47,
+      "create": 11.34,
+      "renew": 20.01,
+      "restore": 19.45,
       "trade": 0,
       "transfer": 0,
       "update": 0
@@ -98,10 +98,10 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 13.58,
-      "renew": 13.58,
-      "restore": 20.39,
-      "trade": 13.58,
+      "create": 13.6,
+      "renew": 13.6,
+      "restore": 20.42,
+      "trade": 13.6,
       "transfer": 0,
       "update": 0
     },
@@ -146,11 +146,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 8.35,
-      "renew": 17.78,
-      "restore": 12.22,
-      "trade": 15.56,
-      "transfer": 8.35,
+      "create": 8.34,
+      "renew": 17.76,
+      "restore": 12.2,
+      "trade": 15.54,
+      "transfer": 8.34,
       "update": 0
     },
     "tld": "be"
@@ -182,11 +182,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 80.09,
-      "renew": 80.09,
-      "restore": 116.83,
+      "create": 80,
+      "renew": 80,
+      "restore": 116.7,
       "trade": 0,
-      "transfer": 80.09,
+      "transfer": 80,
       "update": 0
     },
     "tld": "berlin"
@@ -194,11 +194,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 28.93,
-      "renew": 33.78,
-      "restore": 50.07,
+      "create": 28.9,
+      "renew": 33.74,
+      "restore": 50.01,
       "trade": 0,
-      "transfer": 33.78,
+      "transfer": 33.74,
       "update": 0
     },
     "tld": "best"
@@ -315,10 +315,10 @@
     "provider": "openprovider",
     "regular-price": {
       "create": 11.63,
-      "renew": 18.9,
-      "restore": 29.08,
+      "renew": 18.91,
+      "restore": 29.1,
       "trade": 0,
-      "transfer": 18.9,
+      "transfer": 18.91,
       "update": 0
     },
     "tld": "ca"
@@ -374,11 +374,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 17.79,
-      "renew": 33.37,
+      "create": 17.77,
+      "renew": 33.33,
       "restore": 0,
       "trade": 0,
-      "transfer": 33.37,
+      "transfer": 33.33,
       "update": 0
     },
     "tld": "cat"
@@ -423,8 +423,8 @@
     "provider": "openprovider",
     "regular-price": {
       "create": 8.44,
-      "renew": 26.57,
-      "restore": 48.33,
+      "renew": 26.54,
+      "restore": 48.28,
       "trade": 0,
       "transfer": 0,
       "update": 0
@@ -506,11 +506,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 158,
-      "renew": 158,
+      "create": 157.82,
+      "renew": 157.82,
       "restore": 0,
       "trade": 0,
-      "transfer": 158,
+      "transfer": 157.82,
       "update": 0
     },
     "tld": "co.ke"
@@ -519,7 +519,7 @@
     "provider": "openprovider",
     "regular-price": {
       "create": 6.67,
-      "renew": 16.67,
+      "renew": 16.68,
       "restore": 0,
       "trade": 0,
       "transfer": 0,
@@ -530,9 +530,9 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 6.96,
-      "renew": 12.82,
-      "restore": 19.31,
+      "create": 6.91,
+      "renew": 12.72,
+      "restore": 19.17,
       "trade": 0,
       "transfer": 0,
       "update": 0
@@ -554,10 +554,10 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 13.58,
-      "renew": 13.58,
-      "restore": 20.39,
-      "trade": 13.58,
+      "create": 13.6,
+      "renew": 13.6,
+      "restore": 20.42,
+      "trade": 13.6,
       "transfer": 0,
       "update": 0
     },
@@ -646,7 +646,7 @@
     "regular-price": {
       "create": 5.17,
       "renew": 5.17,
-      "restore": 13.35,
+      "restore": 13.34,
       "trade": 0,
       "transfer": 5.17,
       "update": 0
@@ -746,8 +746,8 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 5.01,
-      "renew": 11.12,
+      "create": 5,
+      "renew": 11.1,
       "restore": 0,
       "trade": 0,
       "transfer": 0,
@@ -758,11 +758,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 7.77,
-      "renew": 14.44,
-      "restore": 16.69,
+      "create": 7.76,
+      "renew": 14.43,
+      "restore": 16.67,
       "trade": 0,
-      "transfer": 13.33,
+      "transfer": 13.31,
       "update": 0
     },
     "tld": "eu"
@@ -866,11 +866,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 6.62,
-      "renew": 7.73,
-      "restore": 27.82,
+      "create": 6.61,
+      "renew": 7.72,
+      "restore": 27.79,
       "trade": 0,
-      "transfer": 7.73,
+      "transfer": 7.72,
       "update": 0
     },
     "tld": "fr"
@@ -926,11 +926,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 277.06,
-      "renew": 183.59,
-      "restore": 91.24,
-      "trade": 27.82,
-      "transfer": 183.59,
+      "create": 276.74,
+      "renew": 183.39,
+      "restore": 91.14,
+      "trade": 27.79,
+      "transfer": 183.39,
       "update": 0
     },
     "tld": "gg"
@@ -1064,11 +1064,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 7.83,
-      "renew": 11.2,
-      "restore": 16.81,
+      "create": 7.85,
+      "renew": 11.21,
+      "restore": 16.84,
       "trade": 0,
-      "transfer": 7.83,
+      "transfer": 7.85,
       "update": 0
     },
     "tld": "in"
@@ -1113,10 +1113,10 @@
     "provider": "openprovider",
     "regular-price": {
       "create": 5.55,
-      "renew": 17.79,
-      "restore": 11.13,
+      "renew": 17.77,
+      "restore": 11.11,
       "trade": 0,
-      "transfer": 17.79,
+      "transfer": 17.77,
       "update": 0
     },
     "tld": "it"
@@ -1232,11 +1232,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 53.73,
-      "renew": 53.73,
-      "restore": 73.33,
+      "create": 53.77,
+      "renew": 53.77,
+      "restore": 73.38,
       "trade": 0,
-      "transfer": 53.73,
+      "transfer": 53.77,
       "update": 0
     },
     "tld": "london"
@@ -1292,11 +1292,11 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 18.9,
-      "renew": 30.03,
-      "restore": 105.71,
+      "create": 18.88,
+      "renew": 30,
+      "restore": 105.59,
       "trade": 0,
-      "transfer": 20.02,
+      "transfer": 19.99,
       "update": 0
     },
     "tld": "me"
@@ -1478,9 +1478,9 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 13.34,
-      "renew": 13.34,
-      "restore": 17.67,
+      "create": 13.33,
+      "renew": 13.33,
+      "restore": 17.65,
       "trade": 0,
       "transfer": 0,
       "update": 0
@@ -1616,8 +1616,8 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 11.65,
-      "renew": 29.78,
+      "create": 11.62,
+      "renew": 29.7,
       "restore": 0,
       "trade": 0,
       "transfer": 0,
@@ -1796,8 +1796,8 @@
   {
     "provider": "openprovider",
     "regular-price": {
-      "create": 20.84,
-      "renew": 33.52,
+      "create": 20.82,
+      "renew": 33.5,
       "restore": 0,
       "trade": 0,
       "transfer": 0,
@@ -2038,7 +2038,7 @@
     "regular-price": {
       "create": 4.73,
       "renew": 12.92,
-      "restore": 94.57,
+      "restore": 94.5,
       "trade": 0,
       "transfer": 12.92,
       "update": 0
@@ -2085,7 +2085,7 @@
     "provider": "openprovider",
     "regular-price": {
       "create": 6.67,
-      "renew": 19.99,
+      "renew": 20,
       "restore": 0,
       "trade": 0,
       "transfer": 0,
