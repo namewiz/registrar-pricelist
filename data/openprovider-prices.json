@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://docs.google.com/spreadsheets/d/1fHBHaxICLF7yhyEI5ir4jvY4H5h4nSa-aIgSMaP0500/export?format=csv&gid=1726709886",
-    "generated_at": "2027-01-01T14:44:15.864Z",
+    "generated_at": "2027-01-02T13:17:47.209Z",
     "header_row_index": 1,
     "data_start_index": 2,
     "rows_processed": 31995,
@@ -2546,19 +2546,19 @@
     "be": {
       "maxYears": 1,
       "member-price": {
-        "create": 6.11,
-        "renew": 6.11,
+        "create": 6.67,
+        "renew": 6.67,
         "restore": 12.2,
-        "trade": 15.54,
-        "transfer": 6.11,
+        "trade": 16.09,
+        "transfer": 6.67,
         "update": 0
       },
       "regular-price": {
-        "create": 8.34,
-        "renew": 17.76,
+        "create": 8.87,
+        "renew": 18.32,
         "restore": 12.2,
-        "trade": 15.54,
-        "transfer": 8.34,
+        "trade": 16.09,
+        "transfer": 8.87,
         "update": 0
       }
     },
@@ -20569,17 +20569,17 @@
     "nl": {
       "maxYears": 1,
       "member-price": {
-        "create": 4.87,
-        "renew": 4.87,
-        "restore": 17.65,
+        "create": 4.99,
+        "renew": 4.99,
+        "restore": 18.09,
         "trade": 0,
         "transfer": 0,
         "update": 0
       },
       "regular-price": {
-        "create": 13.33,
-        "renew": 13.33,
-        "restore": 17.65,
+        "create": 13.66,
+        "renew": 13.66,
+        "restore": 18.09,
         "trade": 0,
         "transfer": 0,
         "update": 0
@@ -20943,16 +20943,16 @@
     "nu": {
       "maxYears": 10,
       "member-price": {
-        "create": 17.32,
-        "renew": 13.36,
+        "create": 19.8,
+        "renew": 14.85,
         "restore": 0,
         "trade": 0,
         "transfer": 0,
         "update": 0
       },
       "regular-price": {
-        "create": 20.82,
-        "renew": 33.5,
+        "create": 23.76,
+        "renew": 37.22,
         "restore": 0,
         "trade": 0,
         "transfer": 0,
@@ -21286,18 +21286,18 @@
       "maxYears": 10,
       "member-price": {
         "create": 7.5,
-        "renew": 19.2,
+        "renew": 21.2,
         "restore": 65,
         "trade": 0,
-        "transfer": 19.2,
+        "transfer": 21.2,
         "update": 0
       },
       "regular-price": {
-        "create": 35.99,
-        "renew": 35.99,
+        "create": 37.99,
+        "renew": 37.99,
         "restore": 65,
         "trade": 0,
-        "transfer": 35.99,
+        "transfer": 37.99,
         "update": 0
       }
     },
@@ -26776,16 +26776,16 @@
     "se": {
       "maxYears": 10,
       "member-price": {
-        "create": 17.32,
-        "renew": 13.36,
+        "create": 19.8,
+        "renew": 14.85,
         "restore": 0,
         "trade": 0,
         "transfer": 0,
         "update": 0
       },
       "regular-price": {
-        "create": 20.82,
-        "renew": 33.5,
+        "create": 23.76,
+        "renew": 37.22,
         "restore": 0,
         "trade": 0,
         "transfer": 0,

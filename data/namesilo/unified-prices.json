@@ -3090,9 +3090,9 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 6.88,
-      "renew": 7.89,
-      "transfer": 6.99
+      "create": 8.89,
+      "renew": 8.89,
+      "transfer": 7.99
     },
     "tld": "nl"
   },
@@ -3130,8 +3130,8 @@
     "currency": "USD",
     "provider": "namesilo",
     "regular-price": {
-      "create": 5.89,
-      "renew": 24.65,
+      "create": 7.89,
+      "renew": 28.78,
       "transfer": 23.75
     },
     "tld": "one"
